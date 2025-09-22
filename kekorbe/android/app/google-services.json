@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1009683541975",
+    "project_id": "kekorbe-955ce",
+    "storage_bucket": "kekorbe-955ce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009683541975:android:44d574d36b210056fda592",
+        "android_client_info": {
+          "package_name": "com.example.kekorbe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDYDijZNqGevvXsh8skw2hKGe6V5ZVBYRk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
